@@ -1,0 +1,50 @@
+<div class="container mt-4">
+
+  <h2>My Profile</h2>
+
+  <form [formGroup]="profileForm" (ngSubmit)="updateProfile()">
+
+    <div class="mb-3">
+      <label>Name</label>
+      <input class="form-control" formControlName="name">
+    </div>
+
+    <div class="mb-3">
+      <label>Email</label>
+      <input class="form-control" formControlName="email">
+    </div>
+
+    <div class="mb-3">
+      <label>Role</label>
+      <input class="form-control" formControlName="role">
+    </div>
+
+    <div class="mb-3">
+      <label>Age</label>
+      <input type="number" class="form-control" formControlName="age">
+    </div>
+
+    <div class="mb-3">
+      <label>Degree</label>
+      <input class="form-control" formControlName="degree">
+    </div>
+
+    <div class="mb-3">
+      <label>State</label>
+      <input class="form-control" formControlName="state">
+    </div>
+
+    <div class="mb-3">
+      <label>Country</label>
+      <input class="form-control" formControlName="country">
+    </div>
+
+    <button class="btn btn-success">
+      Update Profile
+    </button>
+
+     <button class="btn btn-success m-3" routerLink="/user/dashboard">Back</button>
+
+  </form>
+
+</div>

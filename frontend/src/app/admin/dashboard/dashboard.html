@@ -1,0 +1,20 @@
+<div class="container mt-5">
+  <h2>Admin Dashboard</h2><hr><br>
+  
+  <div *ngIf="currentUser" class="card p-2 mb-4 shadow-sm">
+    <h4 style="color: crimson;">Welcome, {{ currentUser.name }} <i class="bi bi-emoji-smile"></i></h4><br>
+    <p><strong>Name:</strong> {{ currentUser.name }}</p>
+    <p><strong>Email:</strong> {{ currentUser.email }}</p>
+    <p><strong>Role:</strong> {{ currentUser.role }}</p>
+    <p><strong>Age:</strong> {{ currentUser.age }}</p>
+    <p><strong>Degree:</strong> {{ currentUser.degree }}</p>
+    <p><strong>State:</strong> {{ currentUser.state }}</p>
+    <p><strong>Country:</strong> {{ currentUser.country }}</p>
+  </div>
+
+  <div class="d-flex justify-content-end align-items-center mb-3">
+    <button class="btn btn-outline-danger" (click)="logout()">Logout</button>
+    <a routerLink="/admin/users" class="btn btn-outline-warning ms-2">Manage Users</a>
+    <button routerLink="/admin/add-user" class="btn btn-primary ms-2">Add User</button>
+  </div>
+</div>

@@ -1,0 +1,62 @@
+<div class="container mt-5">
+
+  <div class="card">
+
+    <div class="card-header">
+      <h3>Hello! {{user.name}}</h3>
+    </div>
+
+    <div class="card-body">
+
+      <p>
+        <strong>Name:</strong>
+        {{ user?.name }}
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        {{ user?.email }}
+      </p>
+
+      <p>
+        <strong>Role:</strong>
+        {{ user?.role }}
+      </p>
+
+      <p>
+        <strong>Age:</strong>
+        {{ user?.age }}
+      </p>
+
+      <p>
+        <strong>Degree:</strong>
+        {{ user?.degree }}
+      </p>
+
+      <p>
+        <strong>State:</strong>
+        {{ user?.state }}
+      </p>
+
+      <p>
+        <strong>Country:</strong>
+        {{ user?.country }}
+      </p>
+
+      <button
+        class="btn btn-danger"
+        (click)="logout()">
+        Logout
+      </button>
+
+      <a
+        routerLink="/user/profile"
+        class="btn btn-primary" style="margin-left: 3px;">
+        My Profile
+      </a>
+
+    </div>
+
+  </div>
+
+</div>

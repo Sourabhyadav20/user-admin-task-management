@@ -1,0 +1,52 @@
+<div class="container mt-4">
+
+  <h2>Edit User</h2>
+
+  <form [formGroup]="editForm" (ngSubmit)="updateUser()">
+
+    <div class="mb-3">
+      <label>Name</label>
+      <input type="text" class="form-control" formControlName="name">
+    </div>
+
+    <div class="mb-3">
+      <label>Email</label>
+      <input type="email" class="form-control" formControlName="email">
+    </div>
+
+    <div class="mb-3">
+      <label>Role</label>
+
+      <select class="form-control" formControlName="role">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label>Age</label>
+      <input type="number" class="form-control" formControlName="age">
+    </div>
+
+    <div class="mb-3">
+      <label>Degree</label>
+      <input type="string" class="form-control" formControlName="degree">
+    </div>
+
+    <div class="mb-3">
+      <label>State</label>
+      <input type="string" class="form-control" formControlName="state">
+    </div>
+
+    <div class="mb-3">
+      <label>Country</label>
+      <input type="string" class="form-control" formControlName="country">
+    </div>
+
+    <button class="btn btn-primary" type="submit">
+      Update User
+    </button>
+
+  </form>
+
+</div>

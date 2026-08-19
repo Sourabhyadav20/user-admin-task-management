@@ -1,0 +1,51 @@
+<div class="container mt-4">
+  <h2>All Users</h2><hr><br>
+
+  <table class="table table-bordered ">
+    <thead>
+      <tr style="font-size: 25px;">
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Age</th>
+        <th>Degree</th>
+        <th>State</th>
+        <th>Country</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (user of users; track user._id) {
+        <tr>
+          <td style="font-weight: bold;">{{ user.name }}</td>
+          <td>{{ user.email }}</td>
+          <td>{{ user.role }}</td>
+          <td>{{ user.age }}</td>
+          <td>{{ user.degree }}</td>
+          <td>{{user.state}}</td>
+          <td>{{user.country}}</td>
+          
+          <td>
+            <button
+              class="btn btn-outline-primary btn-sm"
+              [routerLink]="['/admin/edit-user', user._id]">
+              Edit
+            </button>
+
+            <button
+              class="btn btn-danger btn-sm ms-2"
+              (click)="deleteUser(user._id)">
+              Delete
+            </button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+
+  <button class="btn btn-success" routerLink="/admin/dashboard">Back</button>
+</div>
+
+
+
